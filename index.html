@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>💖 سؤال مهم</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(to bottom, #ff9ec4, #ff5fa2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+  text-align: center;
+  color: white;
+}
+
+.container {
+  position: relative;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.yes {
+  background: white;
+  color: #ff4d88;
+}
+
+.no {
+  background: #ff2e63;
+  color: white;
+  position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>💖 تحبيني؟</h1>
+  
+  <button class="yes" onclick="yesClick()">نعم 😍</button>
+  <button class="no" id="noBtn">لا 😏</button>
+
+  <h2 id="result"></h2>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", moveButton);
+noBtn.addEventListener("click", moveButton);
+
+function moveButton() {
+  const x = Math.random() * (window.innerWidth - 100);
+  const y = Math.random() * (window.innerHeight - 50);
+  
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+}
+
+function yesClick() {
+  document.getElementById("result").innerHTML = "💘 كنت أدري 😍";
+}
+</script>
+
+</body>
+  </html>
